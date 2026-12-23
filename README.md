@@ -119,3 +119,7 @@ venv/Scripts/python.exe -m unittest engine.tests.test_vector_store engine.tests.
 ## License
 
 This project is licensed under Apache-2.0. See `LICENSE`.
+
+---
+
+Maintained by [Vibhek Soni](https://vibheksoni.com/) ([@vibheksoni](https://github.com/vibheksoni)). Backend systems, AI infrastructure and security research.
